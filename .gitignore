@@ -1,0 +1,18 @@
+# Compiled Java bytecode and build directories
+*.class
+bin/
+out/
+build/
+target/
+
+# IDE configuration files
+.antigravity/
+.vscode/
+.idea/
+*.iml
+
+# Operating system and packaging archives
+.DS_Store
+Thumbs.db
+*.zip
+*.docx
